@@ -12,6 +12,8 @@
 
 ## Die Entwicklung der Integrieten Schaltkreise
 
+## Die Zeit der mobilen Endgeräte
+
 ## Zusammenfassung
 
 ## Literatur
